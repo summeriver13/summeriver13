@@ -20,7 +20,22 @@ Wuhan, China · Open to internships in ML infrastructure and quantitative tradin
 
 [Merged contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asummeriver13+-user%3Asummeriver13&type=pullrequests) · [All external pull requests](https://github.com/search?q=is%3Apr+author%3Asummeriver13+-user%3Asummeriver13&type=pullrequests)
 
-## Projects
+## Experience
+
+**Quantitative Trading Developer** · Sep 2025 – May 2026
+
+- Developed trading systems for mainland Chinese, Hong Kong and US equities, as well as futures, integrating QMT, Futu and CTP.
+- Built a C++ wrapper around the CTP SDK for real-time market data and order execution.
+- Developed a cross-platform strategy terminal with Vue 3 and Electron for live market monitoring and risk visualization.
+- Designed a Flask service to synchronize strategy orders, store trading records and track order state changes.
+
+**Software Engineer · Healthcare Systems** · Jul 2024 – Aug 2025
+
+- Developed access control and personnel tracking software for hospital operating rooms.
+- Integrated facial recognition and IC cards with role-based permissions and operating room schedules.
+- Automated incident reporting and prepared acceptance documentation for hardware and software.
+
+## Selected Projects
 
 ### [kt-audit](https://github.com/summeriver13/kt-audit)
 
@@ -36,31 +51,30 @@ I built a Python backtesting engine for China's A-share market. It models board-
 
 Plum supports purged cross-validation, walk-forward analysis, and capacity estimation. [Read the English guide](https://github.com/summeriver13/plum/blob/main/README.en.md).
 
-## Experience
+### [herdface](https://github.com/summeriver13/herdface)
 
-**Trading systems development** · 2024–2026
+A cattle identification system that uses YOLOv8 to locate faces and EfficientNet-B0 to identify individual animals. It evaluates how well the model recognizes known cattle and rejects unfamiliar ones. A Flask interface lets users run predictions.
 
-- Built trading systems for mainland Chinese, Hong Kong, and US equities, as well as futures.
-- Integrated CTP, Futu, and QMT gateways.
-- Built CPython bindings for a C++ SDK.
-- Developed an Electron strategy terminal.
+### [KLineDeck](https://github.com/summeriver13/KLineDeck)
 
-**Healthcare software development** · 2024
+A desktop charting application for China's A-share market. It draws interactive candlestick charts with PySide6 and pyqtgraph, caches historical prices locally, and fetches missing data from Baostock on demand.
 
-Developed access control and identity verification software for hospital operating rooms.
+### [Insights Courses](https://github.com/summeriver13/insights-courses)
+
+A Ruby on Rails learning platform backed by PostgreSQL. Students can enroll in courses, track lesson progress and submit assignments. Instructors can create assessments and grade submissions.
 
 ## Education
 
-- **2026–2028 (expected)** M.Sc. in Machine Learning and Big Data, CCNU–UOW Joint Institute
-- **2020–2024** B.Eng. in Computer Science and Technology, Inner Mongolia University of Technology
+- **Sep 2026 – Present** · M.Sc. in Machine Learning and Big Data, CCNU–UOW Joint Institute
+- **Sep 2020 – Jun 2024** · B.Eng. in Computer Science and Technology, Inner Mongolia University of Technology
 
 ## Technical Skills
 
-- **Languages:** Python, C++, Go, Ruby, JavaScript
+- **Languages:** Python, C++, Go, Ruby, JavaScript, TypeScript
 - **Backend:** FastAPI, Flask, Gin, Ruby on Rails
-- **Frontend:** React, Next.js, Vue 3
-- **Desktop:** PyQt, Electron
-- **Databases:** PostgreSQL, Redis, DuckDB, DolphinDB
-- **Testing & Tooling:** pytest, uv, Ruff, Git
-
-<sub>Reproductions come first; a fix without a failing test is a guess.</sub>
+- **Frontend:** React, Next.js, Vue 3, Tailwind CSS, Bootstrap
+- **Desktop:** PyQt6, PySide6, Electron
+- **Databases:** PostgreSQL, Redis, MongoDB, DuckDB, DolphinDB
+- **Machine Learning:** PyTorch, YOLOv5, YOLOv8
+- **Data & Visualization:** pandas, NumPy, Matplotlib, pyqtgraph
+- **Systems & Tooling:** Linux, Git, pytest, uv, Ruff
