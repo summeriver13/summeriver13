@@ -54,10 +54,13 @@ Developed access control and identity verification software for hospital operati
 - **2026–2028 (expected)** M.Sc. in Machine Learning and Big Data, CCNU–UOW Joint Institute
 - **2020–2024** B.Eng. in Computer Science and Technology, Inner Mongolia University of Technology
 
-## Toolchain
+## Technical Skills
 
-- **Languages:** Python, C++, Go, Ruby
+- **Languages:** Python, C++, Go, Ruby, JavaScript
+- **Backend:** FastAPI, Flask, Gin, Ruby on Rails
+- **Frontend:** React, Next.js, Vue 3
+- **Desktop:** PyQt, Electron
 - **Databases:** PostgreSQL, Redis, DuckDB, DolphinDB
-- **Development:** pytest, uv, Ruff, Electron
+- **Testing & Tooling:** pytest, uv, Ruff, Git
 
 <sub>Reproductions come first; a fix without a failing test is a guess.</sub>
