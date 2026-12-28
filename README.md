@@ -8,6 +8,7 @@ I'm interested in bugs that make wrong results look plausible, from a benchmark 
 
 | Merged PRs | What changed |
 | --- | --- |
+| [CPython #164515](https://github.com/python/cpython/pull/164515) | On Windows, fixed `multiprocessing` handle transfer so a child process can read a file handle opened read-only. |
 | [Ruby #19336](https://github.com/ruby/ruby/pull/19336) | Fixed a compiler bug that could run an enclosing `ensure` block twice after `redo` or `next`. |
 | [CPython #163731](https://github.com/python/cpython/pull/163731) | On Windows, `Popen.communicate()` now raises reader thread errors in the caller instead of returning `None`. |
 | [CPython #160716](https://github.com/python/cpython/pull/160716) | Fixed a Windows remote debugging bug that stopped Ctrl+C from working after two idle minutes. |
