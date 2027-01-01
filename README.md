@@ -8,12 +8,12 @@ I'm interested in bugs that make wrong results look plausible, from a benchmark 
 
 | Merged PRs | What changed |
 | --- | --- |
-| [CPython #164515](https://github.com/python/cpython/pull/164515) | On Windows, fixed `multiprocessing` handle transfer so a child process can read a file handle opened read-only. |
-| [Ruby #19336](https://github.com/ruby/ruby/pull/19336) | Fixed a compiler bug that could run an enclosing `ensure` block twice after `redo` or `next`. |
 | [CPython #163731](https://github.com/python/cpython/pull/163731) | On Windows, `Popen.communicate()` now raises reader thread errors in the caller instead of returning `None`. |
+| [Ruby #19336](https://github.com/ruby/ruby/pull/19336) | Fixed a compiler bug that could run an enclosing `ensure` block twice after `redo` or `next`. |
+| [CPython #164515](https://github.com/python/cpython/pull/164515) | On Windows, fixed `multiprocessing` handle transfer so a child process can read a file handle opened read-only. |
 | [CPython #160716](https://github.com/python/cpython/pull/160716) | Fixed a Windows remote debugging bug that stopped Ctrl+C from working after two idle minutes. |
-| [Pylint #11703](https://github.com/pylint-dev/pylint/pull/11703) | Fixed duplicate plugin diagnostics in parallel runs. |
 | [Astroid #3445](https://github.com/pylint-dev/astroid/pull/3445) · [Pylint #11650](https://github.com/pylint-dev/pylint/pull/11650) | Made namespace package detection respect the search path and fixed a related Pylint crash. |
+| [Pylint #11703](https://github.com/pylint-dev/pylint/pull/11703) | Fixed duplicate plugin diagnostics in parallel runs. |
 
 [More merged contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asummeriver13+-user%3Asummeriver13&type=pullrequests)
 
